@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -NoProfile -Command \"Test-Path 'C:\\\\PlaywrightAIFramework\\\\node_modules\\\\typescript'\" 2>&1)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
